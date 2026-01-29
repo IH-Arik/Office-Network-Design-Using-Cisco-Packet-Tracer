@@ -4,6 +4,10 @@ Packet Tracer Configuration Extractor
 This script helps extract network configurations from Packet Tracer files
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import sys
 import subprocess
